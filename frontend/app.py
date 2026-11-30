@@ -64,7 +64,7 @@ def render_video_grid(videos: list[dict], section_key: str):
     for idx, vid in enumerate(videos):
         with cols[idx % 2]:
             with st.container(border=True):
-                thumb_url = f"https://ytimg.com{vid['video_id']}/hqdefault.jpg"
+                thumb_url = f"https://i.ytimg.com/vi/{vid['video_id']}/hqdefault.jpg"
                 st.image(thumb_url, width="stretch")
                 st.subheader(vid["title"])
                 st.caption(f"Channel: {vid['channelTitle']}")
